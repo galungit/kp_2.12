@@ -1,0 +1,12 @@
+{
+  "name": "project-kp-2-12",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+  "start": "some-server-команда"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
